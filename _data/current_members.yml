@@ -12,11 +12,6 @@
   current_position: Postdoctoral researcher 
   bio: My research bridges synthetic biology and microbial functional molecules. I engineer bacteria as programmable living therapeutics that can sense the tumor microenvironment and produce therapeutic molecules directly at the tumor site. I am interested in developing synthetic biological systems that integrate multiple treatment modalities, such as phototherapy and immunotherapy, to make cancer therapies more precise and effective. I also study bioactive molecules associated with microbes to uncover their biological functions and identify new opportunities for therapeutic development. Outside the lab, I enjoy playing badminton, going for a jog, and exploring new places.
 
-- name: Yi Huang
-  photo: YiHuang.jpg
-  current_position: Master student
-  bio: I love drawing, reading novels, and traveling. I'm a huge fan of Lay Zhang, and I dream of becoming someone as cool and inspiring as him. I'm currently working on discovering new bioactive peptides and using genetically engineered microbes to biosynthesize antimicrobial peptides. I hope to develop live bacterial drugs and make them cheaper and more accessible than those produced through traditional chemical synthesis.
-
 - name: Lin Hu
   photo: LinHu.jpg
   current_position: Master student
@@ -26,3 +21,18 @@
   photo: ZeyuSun.jpg
   current_position: Master student
   bio: My research focuses on harnessing living bacteria as targeted delivery vehicles for antimicrobial peptides. By engineering these bacteria to carry therapeutic peptides directly to infection sites, I aim to improve treatment efficacy and overcome some of the limitations of conventional antimicrobial therapies. Outside the lab, I enjoy running and strength training. Staying active helps me recharge, maintain my energy, and approach my work with a clear and focused mind.
+
+- name: Ziming Zhang
+  photo: ZimingZhang.jpg
+  current_position: Master student
+  bio: My research interests focus on integrating machine learning with experimental biology for the discovery, design, and characterization of bioactive peptides. I am particularly interested in combining computational approaches with wet-lab experiments to identify novel functional peptides, investigate their sequence–function relationships, and characterize their biological activities and mechanisms of action. Outside of research, I enjoy traveling, exploring nature, and spending time in parks. I also have an interest in urban photography, particularly capturing everyday life and the unique character of different cities. In my free time, I enjoy playing video games and basketball.
+
+- name: Zheng Yao
+  photo: ZhengYao.jpg
+  current_position: Master student
+  bio: I like turning small ideas into working experiments. In the lab, I search for useful molecules in nature, especially peptides and small molecule metabolites, and ask whether any of them could become a real medicine. What I enjoy most is seeing a promising candidate gradually turn into something that might one day help a patient. Outside the lab, I swim a few times a week. The pool is the one place where my mind goes quiet. I also unwind with video games in the evening, usually something slow and story-driven.
+
+- name: Zuhao Huang
+  photo: ZuhaoHuang.jpg
+  current_position: Master student
+  bio: I am interested in developing live therapeutics by genetically modifying microbes to produce and deliver bioactive molecules. I hope to develop microbial drugs with effects that traditional drugs don't have. I love cycling and listening to music, which help me stay energetic and clear-minded.
